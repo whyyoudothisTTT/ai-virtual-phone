@@ -1,6 +1,7 @@
 {
     "name": "Float AI",
     "short_name": "Float",
+    "description": "AI virtual phone app",
     "id": "/",
     "start_url": "/",
     "scope": "/",
