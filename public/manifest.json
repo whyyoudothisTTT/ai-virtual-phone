@@ -1,23 +1,14 @@
 {
-    "name": "float",
-    "short_name": "float",
-    "description": "float",
+    "name": "Float AI",
+    "short_name": "Float",
     "id": "/",
     "start_url": "/",
     "scope": "/",
     "display": "standalone",
-    "display_override": [
-        "fullscreen",
-        "standalone"
-    ],
-    "background_color": "#000000",
-    "theme_color": "#000000",
-    "orientation": "portrait",
-    "categories": [
-        "entertainment",
-        "social",
-        "productivity"
-    ],
+    "dir": "ltr",
+    "orientation": "any",
+    "background_color": "#ffffff",
+    "theme_color": "#ffffff",
     "icons": [
         {
             "src": "/icon-192.png",
